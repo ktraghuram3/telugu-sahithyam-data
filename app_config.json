@@ -1,0 +1,13 @@
+{
+  "report_form_action_url": "",
+  "report_fallback_email": "mailmepolyer@gmail.com",
+  "report_entries": {
+    "poem_id": "",
+    "poet_name": "",
+    "work_title": "",
+    "issue_type": "",
+    "user_details": "",
+    "poem_excerpt": "",
+    "app_version": ""
+  }
+}
