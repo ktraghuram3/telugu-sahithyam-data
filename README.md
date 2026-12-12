@@ -1,9 +1,9 @@
-# తెలుగు సాహిత్యం (Telugu Sahithyam) — 145 Poets, 155,632 Clean Literature Items
+# తెలుగు సాహిత్యం (Telugu Sahithyam) — 145 Poets, 152,602 Clean Literature Items
 
 [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Telugu%20Sahithyam-167C73?logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.polyer.telugusahithyam)
 [![PolyEr Apps Hub](https://img.shields.io/badge/PolyEr%20Web-polyerapps.netlify.app-0F5C54)](https://polyerapps.netlify.app)
 
-Certified public-domain classical Telugu literature bundles (**145** poets, **155,632** cleaned items — padyalu, shatakalu, keertanalu, prabandhalu, kavyalu, stories & prose) for the **Telugu Sahithyam** Android app (`com.polyer.telugusahithyam`).
+Certified public-domain classical Telugu literature bundles (**145** poets, **152,602** cleaned items — padyalu, shatakalu, keertanalu, prabandhalu, kavyalu, stories & prose) for the **Telugu Sahithyam** Android app (`com.polyer.telugusahithyam`).
 
 - **Download on Google Play:** https://play.google.com/store/apps/details?id=com.polyer.telugusahithyam
 - **PolyEr Official Apps Hub:** https://polyerapps.netlify.app
@@ -12,7 +12,7 @@ Certified public-domain classical Telugu literature bundles (**145** poets, **15
 ## Scope & Verified Totals
 - **Language Covered:** Classical Telugu (తెలుగు)
 - **Certified Poets:** 145 public-domain Telugu poets with uniform classical heritage portraits
-- **Verified Items:** 155,632 cleaned & structured items (verses with meter & Bhavam/Teeka where available, songs, story/prose chapters, and intros)
+- **Verified Items:** 152,602 cleaned & structured items (verses with meter & Bhavam/Teeka merged, songs, story/prose chapters, and intros)
 - **Fonts & Audio:** 5 bundled Telugu fonts (Tiro Book, Mandali Clean, Sri Krishnadevaraya, Mallanna Print, Ramabhadra Bold) + Telugu Text-to-Speech (TTS) narration + shareable PNG quote posters
 
 ## Famous Telugu Poets Covered (Sample Highlights)
